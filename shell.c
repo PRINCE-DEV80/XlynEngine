@@ -75,7 +75,7 @@ void fdelete(char *sysName) {
 }
 
 void docs(void) {
-    printf("https://github.com/PRINCE-DEV80/XlynEngineDocs-.git\n");
+    printf("https://github.com/PRINCE-DEV80/XlynEngineDocs.git\n");
 }
 void repo(void) {
     printf("https://github.com/PRINCE-DEV80/XlynEngine.git\n");
